@@ -1,0 +1,64 @@
+@import url("https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600&display=swap");
+
+:root {
+  /** Primary (ชมพูหลัก) **/
+  --ion-color-primary: #ff5da2;
+  --ion-color-primary-rgb: 255, 93, 162;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #d94a86;
+  --ion-color-primary-tint: #ff7bb4;
+
+  /** Secondary (ชมพูพาสเทล) **/
+  --ion-color-secondary: #ffd1e6;
+  --ion-color-secondary-rgb: 255, 209, 230;
+  --ion-color-secondary-contrast: #3a0b20;
+  --ion-color-secondary-shade: #e8b7cd;
+  --ion-color-secondary-tint: #ffe0ef;
+
+  /** Tertiary (ชมพูเกือบขาว ใช้เป็นพื้นการ์ด/รายการ) **/
+  --ion-color-tertiary: #fff3f8;
+  --ion-color-tertiary-rgb: 255, 243, 248;
+  --ion-color-tertiary-contrast: #3a0b20;
+  --ion-color-tertiary-shade: #eadbe2;
+  --ion-color-tertiary-tint: #fff7fb;
+
+  /** Text & Background **/
+  --ion-background-color: #fff0f6;
+  --ion-text-color: #3a0b20;
+
+  /** Success / Warning / Danger **/
+  --ion-color-success: #4cd964;
+  --ion-color-warning: #ffd43b;
+  --ion-color-danger: #ff6b6b;
+}
+
+/* Dark Mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    --ion-background-color: #1b1217;
+    --ion-text-color: #f1a3c9;
+    --ion-color-primary: #ff7bb4;
+    --ion-color-secondary: #ffb3d5;
+    --ion-color-tertiary: #3a2030;
+  }
+
+  ion-card {
+    background-color: #23151d;
+  }
+}
+
+/* แนะนำปรับ 2 จุดนี้ให้เข้ากับธีมชมพู */
+ion-toolbar {
+  --background: var(--ion-color-primary);
+  --color: var(--ion-color-primary-contrast);
+}
+
+ion-item {
+  --background-hover: var(--ion-color-secondary-shade);
+  --color: var(--ion-text-color);
+}
+
+ion-label {
+  color: var(--ion-text-color);
+}
